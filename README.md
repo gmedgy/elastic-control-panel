@@ -1,5 +1,4 @@
-# Elasticsearch 6.8 CAT Dashboard
-
+# Elastic Control Panel
 A modular Python Streamlit dashboard for Elasticsearch 6.8.x. It visualizes Elasticsearch CAT APIs, cluster health, node properties, index properties, and records stored inside indices.
 
 The app is designed for internal operational visibility and troubleshooting. It keeps temporary results in the browser session and refreshes data only when you click the relevant **Run** button.
